@@ -359,4 +359,4 @@ This project is for academic/research use.
 
 ---
 
-*Built with ❤️ for Bangla Sign Language accessibility.*
+*md file generated with anthropic for Bangla Sign Language accessibility.*
